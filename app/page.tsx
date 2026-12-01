@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BLOG_URL } from "./ui/websiteData";
+import { SubstackSubscribe } from "./ui/StubstackSubscribe";
 
 export const metadata: Metadata = {
   title: "The Seattle Queer Support Network",
@@ -125,7 +126,7 @@ export default function Home() {
       <div className="flex flex-col align-items">
         <div className="lg:m-10">
           <h1 className="text-5xl text-center font-bold">
-            Subscribe to our newsletter!
+            Subscribe to our Substack!
           </h1>
           <p className="py-4  lg:max-w-9/10 m-auto ">
             I'll put something here once we know how the method people will be
@@ -135,34 +136,7 @@ export default function Home() {
             mollit anim id est laborum.
           </p>
         </div>
-        <div className="flex flex-row  justify-center gap-3 mb-20">
-          <div className="flex flex-col">
-            <label className="input validator">
-              <input
-                type="email"
-                placeholder="your email here"
-                required
-                name="email"
-                // onChange={handleChange}
-                maxLength={30}
-              />
-            </label>
-
-            <div className="validator-hint hidden">
-              Enter valid email address
-            </div>
-          </div>
-          <button
-            className="btn btn-custom"
-            id="submit"
-            type="submit"
-
-            //disabled={loading}
-          >
-            {" "}
-            Submit
-          </button>
-        </div>
+        <SubstackSubscribe />
       </div>
     </>
   );
