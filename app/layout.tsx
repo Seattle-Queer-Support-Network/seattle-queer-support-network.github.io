@@ -18,6 +18,11 @@ export default function RootLayout({
       <head>
         <JsonLD data={jsonLD} />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <script
+          async
+          src="https://widgets.givebutter.com/latest.umd.cjs?acct=1iB7KlGWPsEqseJz&p=other"
+        ></script>
       </head>
       <body className="min-w-sm max-w-xlg ">
         {process.env.NEXT_PUBLIC_UNDER_CONSTRUCTION == "true" ? (

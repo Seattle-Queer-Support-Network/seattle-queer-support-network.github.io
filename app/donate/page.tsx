@@ -5,34 +5,37 @@ export const metadata: Metadata = {
   description: "",
 };
 
+declare module "react" {
+  namespace JSX {
+    interface IntrinsicElements {
+      "givebutter-widget": any;
+    }
+  }
+}
 export default function Page() {
   return (
     <>
-      <div className={"flex lg:flex-row flex-col items-center  "}>
-        <img
-          alt="alt text goes here"
-          title="alt text goes here"
-          src={"/images/couple2.jpg"}
-          className="lg:max-w-sm md:max-w-sm object-contain md:object-cover m-3  "
-        />
+      <div className={"flex flex-col items-center"}>
+        <div className="flex flex-row items-center">
+          <div className={"flex flex-col items-center max-w-5/10 "}>
+            <h1 className="text-5xl text-center font-bold">Donate</h1>
 
-        <div>
-          <h1 className="text-5xl text-center font-bold">Donate</h1>
+            <p className="py-4 text-center ">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem
+              ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+              tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <img
+              alt="alt text goes here"
+              title="alt text goes here"
+              src={"/images/couple2.jpg"}
+              className="lg:max-w-sm md:max-w-sm object-contain md:object-cover m-3  "
+            />
+          </div>
 
-          <p className="py-4 text-center lg:max-w-9/10 m-auto ">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-            aliquip ex ea commodo consequat. Duis aute irure dolor in
-            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-            culpa qui officia deserunt mollit anim id est laborum.
-          </p>
+          <givebutter-widget id="gMYAov" className="p-10"></givebutter-widget>
         </div>
-      </div>
-      <hr className="border border-custom lg:m-5 w-full" />
-      <div className="flex">
-        <p>give butter form will go here once Clare is given accesss</p>
       </div>
     </>
   );
