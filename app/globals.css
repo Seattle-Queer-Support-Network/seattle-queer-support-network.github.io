@@ -28,6 +28,13 @@
 }
 }
 
+#calander{
+  width: 80vw;
+  height: 80vh;
+  max-width: 980px;
+  max-height: 800px;
+}
+
 form legend,
 form input{
   color: black
@@ -140,5 +147,8 @@ p{
   p{
   font-size: small;
 }
-
+#calander{
+  width: 90vw;
+  height: 80vh;
+}
 }
