@@ -11,14 +11,19 @@ export default function Home() {
   return (
     <>
       <div className="flex p-10 lg:flex-row flex-col md:items-center bg-[url('./../public/images/pride-flag.png')] bg-cover bg-no-repeat ">
-        <div className="sm:m-10  lg:mt-20 bg-white/75  p-5 ">
-          <h1 className="text-5xl text-center font-bold">Cool Motto Here</h1>
+        <div className="sm:m-10  lg:mt-20 bg-white/75  p-5 flex flex-col items-center ">
+          <h1 className="text-5xl text-center font-bold">
+            Queer Centered Support Groups and Events in Seattle
+          </h1>
           <p className="py-4  lg:max-w-9/10 m-auto  ">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
             ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
             aliquip ex ea commodo consequat.
           </p>
+          <a className="btn m-3 btn-custom " href="/programs/current-programs">
+            Find A Group
+          </a>
         </div>
       </div>
       <hr className="border border-custom  w-full lg:m-5" />
