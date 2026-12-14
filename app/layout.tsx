@@ -1,10 +1,12 @@
 import "./globals.css";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import { JsonLD } from "./ui/JsonLD";
 import { Menu } from "./ui/Menu";
 import { FaInstagram, FaTiktok } from "react-icons/fa6";
 import { jsonLD } from "./ui/websiteData";
 import { Providers } from "./ui/providers";
 import UnderConstruction from "./ui/UnderConstruction";
+
 import { config } from "./config";
 
 export default function RootLayout({
@@ -29,6 +31,8 @@ export default function RootLayout({
           <UnderConstruction />
         ) : (
           <Providers>
+            <GoogleAnalytics gaId="G-0KZY8GNDBM" />
+
             <Menu />
             <div className="grid">
               <div
