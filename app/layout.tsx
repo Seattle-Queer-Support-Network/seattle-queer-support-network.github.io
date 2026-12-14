@@ -27,12 +27,12 @@ export default function RootLayout({
         ></script>
       </head>
       <body className="min-w-sm max-w-xlg ">
+        <GoogleAnalytics gaId="{PUT GOOGLE ANALYTIC ID HERE}" />
+
         {process.env.NEXT_PUBLIC_UNDER_CONSTRUCTION == "true" ? (
           <UnderConstruction />
         ) : (
           <Providers>
-            <GoogleAnalytics gaId="G-0KZY8GNDBM" />
-
             <Menu />
             <div className="grid">
               <div
