@@ -14,6 +14,7 @@ export default function GroupLeadForm() {
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."
           name="what"
+          id="what"
           required
           maxLength={300}
         ></textarea>
@@ -30,6 +31,7 @@ export default function GroupLeadForm() {
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."
           name="why"
+          id="why"
           required
           maxLength={300}
         ></textarea>
@@ -46,6 +48,7 @@ export default function GroupLeadForm() {
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."
           name="experience"
+          id="experiance"
           required
           maxLength={300}
         ></textarea>

@@ -17,6 +17,7 @@ export default function VolunteerForm() {
         </label>
         <select
           name="areaOfInterest"
+          id="areaOfInterest"
           className="border-2 border-solid p-3"
           onChange={(e) => {
             if (e.target.value == "other") {
@@ -49,6 +50,7 @@ export default function VolunteerForm() {
             className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
             placeholder="..."
             name="otherAreaOfInterestDescription"
+            id="otherAreaOfInterestDescription"
             required
             maxLength={300}
           ></textarea>
@@ -66,6 +68,7 @@ export default function VolunteerForm() {
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."
           name="why"
+          id="why"
           required
           maxLength={300}
         ></textarea>

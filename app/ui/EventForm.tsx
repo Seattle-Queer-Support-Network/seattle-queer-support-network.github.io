@@ -41,6 +41,7 @@ export default function EventForm() {
           className="input w-full"
           placeholder="Type here"
           name="location"
+          id="location"
           required
           maxLength={30}
         />
@@ -57,6 +58,7 @@ export default function EventForm() {
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."
           name="description"
+          id="description"
           required
           maxLength={300}
         ></textarea>

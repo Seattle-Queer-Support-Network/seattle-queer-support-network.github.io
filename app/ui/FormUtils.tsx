@@ -94,6 +94,7 @@ export function BaseForm({
               type="text"
               className="input w-full"
               name="name"
+              id="name"
               required
               maxLength={30}
             />
@@ -112,6 +113,7 @@ export function BaseForm({
               placeholder="mail@site.com"
               required
               name="email"
+              id="email"
               maxLength={30}
             />
 
@@ -132,6 +134,7 @@ export function BaseForm({
               className="input validator w-full"
               placeholder="(000) 000-0000"
               name="phone"
+              id="phone"
               maxLength={14}
               // only supports US numbers
               pattern="\(?\d{3}\)?-? *\d{3}-? *-?\d{4}"

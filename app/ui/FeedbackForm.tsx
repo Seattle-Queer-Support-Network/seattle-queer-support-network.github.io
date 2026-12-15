@@ -11,6 +11,7 @@ export default function FeedbackForm() {
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."
           name="message"
+          id="message"
           required
           maxLength={300}
         ></textarea>
