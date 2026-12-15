@@ -14,7 +14,9 @@ export type GroupData={
   time: string;
   icon: string;
   location: string;
-  contact: string
+  contact: string;
+  iconTitleText: string;
+  iconAltText: string;
 }
 
 export type AdminData={
@@ -73,7 +75,9 @@ export const WEBSITE_TITLE= "Queer Support Network"
   time: "2:00pm - 4:00pm, every 3rd Thursday of the month",
   location: "Ballard",
   contact: "steve@steve.com",
-  icon: '/images/groupIcons/depression.png'
+  icon: '/images/groupIcons/depression.png',
+    iconAltText: "alt text goes here",
+    iconTitleText: "title text goes here"
 },
    {title:"Group Title",
       description: "Group description goes here. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Group description goes here. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt molli.",
@@ -82,7 +86,9 @@ export const WEBSITE_TITLE= "Queer Support Network"
   time: "2:00pm - 4:00pm, every 3rd Thursday of the month",
   location: "Ballard",
   contact: "steve@steve.com",
-    icon: '/images/heart.png'
+    icon: '/images/heart.png',
+    iconAltText: "alt text goes here",
+    iconTitleText: "title text goes here"
 },
    {title:"Group Title",
       description: "Group description goes here. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Group description goes here. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt molli.",
@@ -91,7 +97,9 @@ export const WEBSITE_TITLE= "Queer Support Network"
   time: "2:00pm - 4:00pm, every 3rd Thursday of the month",
   location: "Ballard",
   contact: "steve@steve.com",
-    icon: '/images/groupIcons/trans.png'
+    icon: '/images/groupIcons/trans.png',
+      iconAltText: "alt text goes here",
+    iconTitleText: "title text goes here"
 },
    {title:"Group Title",
       description: "Group description goes here. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Group description goes here. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt molli.",
@@ -100,7 +108,9 @@ export const WEBSITE_TITLE= "Queer Support Network"
   time: "2:00pm - 4:00pm, every 3rd Thursday of the month",
   location: "Ballard",
   contact: "steve@steve.com",
-    icon: '/images/heart.png'
+    icon: '/images/heart.png',
+      iconAltText: "alt text goes here",
+    iconTitleText: "title text goes here"
 },
    {title:"Group Title",
       description: "Group description goes here. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Group description goes here. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt molli.",
@@ -109,7 +119,9 @@ export const WEBSITE_TITLE= "Queer Support Network"
   time: "2:00pm - 4:00pm, every 3rd Thursday of the month",
   location: "Ballard",
   contact: "steve@steve.com",
-    icon: '/images/groupIcons/wlw.png'
+    icon: '/images/groupIcons/wlw.png',
+      iconAltText: "alt text goes here",
+    iconTitleText: "title text goes here"
 }
 ]
 

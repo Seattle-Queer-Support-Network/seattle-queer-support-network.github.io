@@ -84,7 +84,7 @@ export function BaseForm({
           <input type="hidden" name="formType" value={formName} />
           <div>
             <label
-              htmlFor="name"
+              htmlFor={"name-" + formName}
               className="fieldset-legend  required flex flex-col items-center m-1"
             >
               Name *
@@ -94,7 +94,7 @@ export function BaseForm({
               type="text"
               className="input w-full"
               name="name"
-              id="name"
+              id={"name-" + formName}
               required
               maxLength={30}
             />
@@ -102,7 +102,7 @@ export function BaseForm({
           <div>
             <label
               className="fieldset-legend flex flex-col items-center m-1"
-              htmlFor="email"
+              htmlFor={"email-" + formName}
             >
               Email *
             </label>
@@ -113,7 +113,7 @@ export function BaseForm({
               placeholder="mail@site.com"
               required
               name="email"
-              id="email"
+              id={"email-" + formName}
               maxLength={30}
             />
 
@@ -123,7 +123,7 @@ export function BaseForm({
           </div>
           <div>
             <label
-              htmlFor="phone"
+              htmlFor={"phone-" + formName}
               className="fieldset-legend flex flex-col items-center m-1 "
             >
               Phone
@@ -134,7 +134,7 @@ export function BaseForm({
               className="input validator w-full"
               placeholder="(000) 000-0000"
               name="phone"
-              id="phone"
+              id={"phone-" + formName}
               maxLength={14}
               // only supports US numbers
               pattern="\(?\d{3}\)?-? *\d{3}-? *-?\d{4}"

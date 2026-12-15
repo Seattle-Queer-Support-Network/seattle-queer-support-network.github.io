@@ -34,12 +34,12 @@ export default function Page() {
             >
               <div className="flex flex-col text-center gap-3 bg-white p-5 rounded-lg">
                 <img
-                  alt="alt text goes here"
-                  title="alt text goes here"
+                  alt={group.iconAltText}
+                  title={group.iconTitleText}
                   src={group.icon}
                   className=" object-contain h-20  m-5 "
                 />
-                <h1 className="text-5xl  ">{group.title}</h1>
+                <h2 className="text-5xl  ">{group.title}</h2>
                 <p className="">{group.description}</p>
                 <hr className="border border-custom lg:m-5 w-full" />
 

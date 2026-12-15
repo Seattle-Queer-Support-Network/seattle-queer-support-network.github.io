@@ -10,7 +10,11 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
-      <div className="flex p-10 lg:flex-row flex-col md:items-center bg-[url('./../public/images/pride-flag.png')] bg-cover bg-no-repeat ">
+      <div
+        className="flex p-10 lg:flex-row flex-col md:items-center bg-[url('./../public/images/pride-flag.png')] bg-cover bg-no-repeat "
+        role="img"
+        aria-label="alt text goes here"
+      >
         <div className="sm:m-10  lg:mt-20 bg-white/75  p-5 flex flex-col items-center ">
           <h1 className="text-5xl text-center font-bold">
             Queer Centered Support Groups and Events in Seattle
@@ -31,7 +35,7 @@ export default function Home() {
       <div className="flex lg:flex-row flex-col items-center">
         <img
           alt="alt text goes here"
-          title="alt text goes here"
+          title="title text goes here"
           src={"/images/hug.jpg"}
           className="lg:max-w-sm md:max-w-sm object-contain md:object-cover  m-5 "
         />
@@ -60,7 +64,7 @@ export default function Home() {
           <div className="flex flex-col items-center">
             <img
               alt="alt text goes here"
-              title="alt text goes here"
+              title="title text goes here"
               src={"/images/group4.jpg"}
               className="lg:max-w-sm md:max-w-sm object-contain md:object-cover   m-5 "
             />
@@ -74,7 +78,7 @@ export default function Home() {
           <div className="flex flex-col items-center">
             <img
               alt="alt text goes here"
-              title="alt text goes here"
+              title="title text goes here"
               src={"/images/friends2.jpg"}
               className="lg:max-w-sm md:max-w-sm object-contain md:object-cover   m-5 "
             />
@@ -85,7 +89,7 @@ export default function Home() {
           <div className="flex flex-col items-center">
             <img
               alt="alt text goes here"
-              title="alt text goes here"
+              title="title text goes here"
               src={"/images/pride-parade.jpg"}
               className="lg:max-w-sm md:max-w-sm object-contain md:object-cover   m-5 "
             />
@@ -103,7 +107,7 @@ export default function Home() {
       <div className="flex lg:flex-row-reverse flex-col items-center">
         <img
           alt="alt text goes here"
-          title="alt text goes here"
+          title="title text goes here"
           src={"/images/couple.jpg"}
           className="lg:max-w-sm md:max-w-sm object-contain md:object-cover    m-5 "
         />

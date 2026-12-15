@@ -12,11 +12,7 @@ export function Menu() {
     <div className="max-lg:collapse bg-base-200 w-full rounded-md ">
       <div className="collapse-title navbar menu-custom">
         <div className="navbar-start">
-          <label
-            htmlFor="navbar-1-toggle"
-            className="btn btn-custom mr-5 min-xl:hidden"
-            onClick={onClick}
-          >
+          <div className="btn btn-custom mr-5 min-xl:hidden" onClick={onClick}>
             <svg
               xmlns="http://www.w3.org/2000/svg"
               className="h-5 w-5"
@@ -32,7 +28,7 @@ export function Menu() {
                 d="M4 6h16M4 12h8m-8 6h16"
               />
             </svg>
-          </label>
+          </div>
           <a href="/">
             <h1 className="text-5xl base-font">SQSN</h1>
           </a>

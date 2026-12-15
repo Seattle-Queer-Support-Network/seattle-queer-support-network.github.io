@@ -27,7 +27,7 @@ export default function Page() {
           </p>
           <img
             alt="alt text goes here"
-            title="alt text goes here"
+            title="title text goes here"
             src={"/images/couple2.jpg"}
             className="lg:max-w-sm md:max-w-sm object-contain md:object-cover m-3  "
           />

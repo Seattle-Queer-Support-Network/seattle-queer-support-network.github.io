@@ -37,7 +37,7 @@ export default function Page() {
       <div className={"flex flex-col lg:flex-row-reverse  items-center "}>
         <img
           alt="alt text goes here"
-          title="alt text goes here"
+          title="title text goes here"
           src={"/images/friends.jpg"}
           className="lg:max-w-sm md:max-w-sm object-contain md:object-cover mb-3  "
         />
@@ -61,7 +61,7 @@ export default function Page() {
       <div className={"flex flex-col lg:flex-row items-center"}>
         <img
           alt="alt text goes here"
-          title="alt text goes here"
+          title="title text goes here"
           src={"/images/pride-parade2.jpg"}
           className="lg:max-w-sm md:max-w-sm object-contain md:object-cover mb-3 "
         />
@@ -97,7 +97,7 @@ export default function Page() {
               >
                 <img
                   alt="alt text goes here"
-                  title="alt text goes here"
+                  title="title text goes here"
                   src={admin.image}
                   className=" mb-3 object-scale-down max-w-3xs p-3 "
                 />

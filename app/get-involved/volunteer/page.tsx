@@ -12,7 +12,7 @@ export default function Page() {
       <div className={"flex lg:flex-row-reverse flex-col items-center  "}>
         <img
           alt="alt text goes here"
-          title="alt text goes here"
+          title="title text goes here"
           src={"/images/group3.jpg"}
           className="lg:max-w-sm md:max-w-sm object-contain md:object-cover mb-5 "
         />
