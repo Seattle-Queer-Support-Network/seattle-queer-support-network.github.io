@@ -9,9 +9,12 @@ export default function VolunteerForm() {
   return (
     <BaseForm access_key={VOLUNTEER_ACCESS_KEY} formName={"Volunteer Form"}>
       <div className="flex flex-col center-items mt-5 mb-5">
-        <legend className="fieldset-legend  flex flex-col items-center m-1">
+        <label
+          className="fieldset-legend  flex flex-col items-center m-1"
+          htmlFor="areaOfInterest"
+        >
           Area of Interest *
-        </legend>
+        </label>
         <select
           name="areaOfInterest"
           className="border-2 border-solid p-3"
@@ -36,9 +39,12 @@ export default function VolunteerForm() {
 
       {other ? (
         <div>
-          <legend className="fieldset-legend  flex flex-col items-center m-1">
+          <label
+            className="fieldset-legend flex flex-col items-center m-1"
+            htmlFor="otherAreaOfInterestDescription"
+          >
             What is your area of interest? *
-          </legend>
+          </label>
           <textarea
             className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
             placeholder="..."
@@ -50,9 +56,12 @@ export default function VolunteerForm() {
       ) : null}
 
       <div>
-        <legend className="fieldset-legend  flex flex-col items-center m-1">
+        <label
+          className="fieldset-legend  flex flex-col items-center m-1"
+          htmlFor="why"
+        >
           Why do you want to work with us? *
-        </legend>
+        </label>
         <textarea
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."

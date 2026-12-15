@@ -4,9 +4,12 @@ export default function ContactForm() {
   return (
     <BaseForm access_key={CONTACT_ACCESS_KEY} formName={"Contact Form"}>
       <div>
-        <legend className="fieldset-legend  flex flex-col items-center m-1">
+        <label
+          className="fieldset-legend flex flex-col items-center m-1"
+          htmlFor="message"
+        >
           Message *
-        </legend>
+        </label>
         <textarea
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."

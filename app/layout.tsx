@@ -14,9 +14,8 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  console.log(config.under_construction);
   return (
-    <html suppressHydrationWarning>
+    <html suppressHydrationWarning lang="en">
       <head>
         <JsonLD data={jsonLD} />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />

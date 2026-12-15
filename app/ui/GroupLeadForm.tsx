@@ -4,9 +4,12 @@ export default function GroupLeadForm() {
   return (
     <BaseForm access_key={GROUP_LEAD_ACCESS_KEY} formName={"Group Lead Form"}>
       <div>
-        <legend className="fieldset-legend  flex flex-col items-center m-1">
+        <label
+          className="fieldset-legend flex flex-col items-center m-1"
+          htmlFor="what"
+        >
           What type of group do you wish to start? *
-        </legend>
+        </label>
         <textarea
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."
@@ -17,9 +20,12 @@ export default function GroupLeadForm() {
       </div>
 
       <div>
-        <legend className="fieldset-legend  flex flex-col items-center m-1">
+        <label
+          className="fieldset-legend flex flex-col items-center m-1"
+          htmlFor="why"
+        >
           Why do you want to work with us? *
-        </legend>
+        </label>
         <textarea
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."
@@ -30,9 +36,12 @@ export default function GroupLeadForm() {
       </div>
 
       <div>
-        <legend className="fieldset-legend  flex flex-col items-center m-1">
+        <label
+          className="fieldset-legend flex flex-col items-center m-1"
+          htmlFor="experiance"
+        >
           What is your experience running groups? *
-        </legend>
+        </label>
         <textarea
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."

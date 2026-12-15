@@ -7,7 +7,9 @@ export default function EventForm() {
         <legend className="fieldset-legend  flex flex-col items-center m-1">
           Event Time *
         </legend>
-        <p className="p-2">Start Time</p>
+        <label className="p-2" htmlFor="startTime">
+          Start Time
+        </label>
         <input
           className="p-2"
           type="time"
@@ -15,7 +17,9 @@ export default function EventForm() {
           name="startTime"
           required
         />
-        <p className="p-2">End Time</p>
+        <label htmlFor="endTime" className="p-2">
+          End Time
+        </label>
         <input
           className="p-2"
           type="time"
@@ -26,9 +30,12 @@ export default function EventForm() {
       </div>
 
       <div>
-        <legend className="fieldset-legend  flex flex-col items-center m-1">
+        <label
+          className="fieldset-legend flex flex-col items-center m-1"
+          htmlFor="location"
+        >
           Event Location *
-        </legend>
+        </label>
         <input
           type="text"
           className="input w-full"
@@ -40,9 +47,12 @@ export default function EventForm() {
       </div>
 
       <div>
-        <legend className="fieldset-legend  flex flex-col items-center m-1">
+        <label
+          className="fieldset-legend flex flex-col items-center m-1"
+          htmlFor="description"
+        >
           Event Description *
-        </legend>
+        </label>
         <textarea
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."

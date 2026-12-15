@@ -7,9 +7,12 @@ export default function GroupSuggestionForm() {
       formName={"Group Suggestion Form"}
     >
       <div>
-        <legend className="fieldset-legend  flex flex-col items-center m-1">
+        <label
+          className="fieldset-legend  flex flex-col items-center m-1"
+          htmlFor="groupSuggestion"
+        >
           What kind of group are you looking for? *
-        </legend>
+        </label>
         <textarea
           className="textarea h-50 w-full lg:min-w-100 md:min-w-100"
           placeholder="..."
